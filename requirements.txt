@@ -1,0 +1,10 @@
+streamlit>=1.36,<2
+pandas>=2.0,<3
+beautifulsoup4>=4.12,<5
+lxml>=5.2,<7
+openpyxl>=3.1,<4
+matplotlib>=3.8,<4
+python-dateutil>=2.9,<3
+requests>=2.31,<3
+dateparser>=1.2,<2
+youtube-comment-downloader==0.1.78

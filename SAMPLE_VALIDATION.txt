@@ -1,0 +1,29 @@
+VALIDATION USING THE PROVIDED YOUTUBE MHTML SAMPLE
+===================================================
+
+Source file:
+PPATK Blokir Rekening Bank Dormant _ Kabar Petang tvOne - YouTube.mhtml
+
+Detected metadata:
+- Video title: PPATK Blokir Rekening Bank Dormant | Kabar Petang tvOne
+- Video ID: LmPbV47e7lU
+- Channel: tvOneNews
+- Displayed view count: 23K views
+- Displayed YouTube comment count: 322 Comments
+- MHTML capture date: 2026-07-25 17:25:10 +07:00
+
+Extraction validation:
+- Comment thread elements found: 60
+- Comment records extracted: 60
+- Top-level comments extracted: 60
+- Loaded replies extracted: 0
+- Comments with an identifiable comment ID: 60
+- Comments with at least one displayed like: 48
+- Top-level comments showing at least one reply: 12
+- Total displayed likes across extracted records: 300
+- Maximum displayed likes on one extracted comment: 65
+
+Interpretation:
+The archive displays 322 comments on YouTube, but only 60 comment cards were stored in the
+MHTML file. Replies were not stored as full comment cards even though 12 top-level comments
+showed reply counts. To extract replies, open them before saving the YouTube page as MHTML.
